@@ -15,6 +15,4 @@ This is a application which intends to do datagen for the user without the hassl
 
 ## How to enter info by Model Type;
 
-### 1.21.4
-
-https://github.com/SaxbyMod/MinecraftModDatagen/wiki/1.21.4
+### [1.21.4](https://github.com/SaxbyMod/MinecraftModDatagen/wiki/1.21.4)
